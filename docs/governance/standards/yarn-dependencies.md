@@ -22,7 +22,7 @@ This **Workflows** doc covers **day‑to‑day operational steps** for working w
 
 - Common Yarn commands for contributors
 - When and how to install dependencies at the root
-- Typical contributor workflow from install to PR
+- Typical contributor workflow from install to MR
 - Local self‑checks to avoid CI failures
 - Deduplication workflow and troubleshooting
 
@@ -123,5 +123,5 @@ Deduplication reduces bundle size, prevents resolution drift, and ensures consis
 - Contributors should review the [Enforcement Mechanisms](#enforcement-mechanisms) before adding or modifying dependencies.
 - Violations of these rules may block merges until corrected.
 - Any plugin additions must be documented here with rationale.
-- Any exceptions require explicit approval documented in the PR description.
+- Any exceptions require explicit approval documented in the MR description.
 - Keep this document updated as new tools or practices emerge.

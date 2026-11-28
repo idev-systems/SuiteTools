@@ -72,7 +72,7 @@ Specify the **affected area of the suite**.
 
 ## Commit Message Format
 
-This format follows the Copilot-style template and adds GitHub issue numbers for traceability.
+This format follows the Copilot-style template and adds GitLab issue numbers for traceability.
 
 ```txt
 #<issue #> <type>(<scope>): <short summary>

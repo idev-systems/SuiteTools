@@ -37,7 +37,7 @@ We are committed to a welcoming, respectful, and collaborative environment for e
 ## 📏 Enforcement
 
 - Reports can be sent to **conduct@[pending-domain]**
-  _(This address will be updated once the SuiteTools domain is active. Until then, please use the GitHub issue tracker or contact a maintainer directly.)_
+  _(This address will be updated once the SuiteTools domain is active. Until then, please use the [GitLab issue tracker](https://gitlab.com/idev-systems/labs/SuiteTools/-/issues) or contact a maintainer directly.)_
 - All reports will be reviewed and handled confidentially.
 - Consequences may include warnings, temporary bans, or removal from the project.
 

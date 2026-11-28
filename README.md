@@ -1,9 +1,9 @@
 # SuiteTools README
 
-Last updated: July 12, 2026
+Last updated: November 27, 2026
 
-> **Canonical home:** [gitlab.com/idev-systems/labs/SuiteTools](https://gitlab.com/idev-systems/labs/SuiteTools) — open issues and merge requests here.  
-> A public GitHub repository may exist as a **read-only mirror** for discoverability only.
+> **Canonical home:** [gitlab.com/idev-systems/labs/SuiteTools](https://gitlab.com/idev-systems/labs/SuiteTools) — open issues and merge requests on GitLab.  
+> The copy at [github.com/idev-systems/SuiteTools](https://github.com/idev-systems/SuiteTools) is a **read-only mirror**; issues and pull requests are not accepted there.
 
 <!-- License badges: keep in sync with LICENSE, LICENSE-DOCS.md and ATTRIBUTION.md -->
 [![Docs License: CC BY 4.0](https://img.shields.io/badge/Docs%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE-DOCS.md) [![Source Code License: GPLv3-or-later](https://img.shields.io/badge/Source%20Code-GPLv3--or--later-yellow.svg)](LICENSE)
@@ -73,7 +73,7 @@ SuiteTools monorepo
 
 #### ⚙️ `backend/`
 
-- Leverages my [NetSuite-TypeScript-SDF template](https://github.com/mattplant/NetSuite-TypeScript-SDF)
+- Leverages my [NetSuite TypeScript SDF Project Template](https://github.com/idev-systems/netsuite-ts-sdf-template)
 - Author SuiteScript TypeScript under `backend/TypeScripts/`; SDF deployable tree stays under `backend/src/`
 - For additional information, see the [backend README](./backend/README.md)
 
@@ -141,5 +141,5 @@ It should be updated whenever SuiteTools’ structure, governance, or onboarding
 > 💡 **Principle:** Documentation about the project is as important as the project itself.
 > Keeping this file current ensures contributors always have a reliable entry point.
 
-> 🔗 **Practice:** Revise this README in the same pull request as related architectural or governance changes, and cross‑link to updated standards or guides.
+> 🔗 **Practice:** Revise this README in the same merge request as related architectural or governance changes, and cross‑link to updated standards or guides.
 > For the full set of enforceable standards, see the [Governance Index](./docs/governance/README.md).

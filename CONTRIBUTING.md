@@ -35,7 +35,7 @@ The focus during this phase is on building a strong foundation so that when cont
 - You can **open issues** for questions, feedback, or suggestions.
 - You can **learn from the governance docs** to understand how SuiteTools is structured for future contributors.
 
-💡 **Looking ahead:** Contributions will reopen once the suite’s codebase, documentation and governancereach a stable baseline. At that point, external pull requests will be actively encouraged and supported.
+💡 **Looking ahead:** Contributions will reopen once the suite’s codebase, documentation and governancereach a stable baseline. At that point, external merge requests will be actively encouraged and supported.
 
 ---
 
@@ -67,7 +67,7 @@ Quick reference for maintainers:
    - Update relevant documents
    - Do not edit `CHANGELOG.md` unless this merge request *is* the release. Substantive work is recorded in the next release changelog — see the [Build & Release Checklist](./docs/guides/build-release-checklist.md)
    - Maintain attribution if reusing external code or assets
-5. **Submit** a pull request:
+5. **Submit** a merge request:
    - Link to the issue you opened
    - Describe your change and its impact on the suite
 
@@ -99,7 +99,7 @@ For details, see the canonical sources:
 
 ## 🛫 First‑Time Contributor Tips
 
-- Start small — typo fixes, doc clarifications, or adding examples are great first PRs.
+- Start small — typo fixes, doc clarifications, or adding examples are great first MRs.
 - Use our **badge clusters** and **visual discoverability cues** when adding new docs.
 - Review the [Installation Guide](./docs/guides/installation.md) and [Customization Guide](./docs/guides/customizing.md) to understand how SuiteTools is set up and extended.
 - Ask questions early in the issue thread — we value clarity over assumptions.

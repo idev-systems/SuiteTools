@@ -63,7 +63,7 @@ SuiteTools enforces trust and long-term maintainability through typed models, sc
   - **Yarn** for monorepo management, dependency resolution, and workspace orchestration.
   - **Biome** for linting and formatting, from a single suite-wide configuration.
   - **Git** version control, with a focus on clear commit messages onto issue/feature branches.
-  - **Github** for code hosting, issue tracking
+  - **GitLab** for code hosting, issue tracking
   - **VS Code** as the primary development environment with recommended extensions and settings.
 - Frontend
   - **React** for building the user interface.

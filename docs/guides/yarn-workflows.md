@@ -14,7 +14,7 @@ Covers **day‑to‑day operational steps** for working with Yarn in SuiteTools:
 
 - Common Yarn commands
 - When and how to install dependencies at the root
-- Typical contributor workflow from install to PR
+- Typical contributor workflow from install to MR
 - Local self‑checks to avoid CI failures
 - Deduplication workflow and troubleshooting
 
@@ -152,8 +152,8 @@ These steps are designed to save you time by catching issues early which is fast
 5. **Commit lockfile changes** if dependencies were added or removed.
    - Keep lockfile updates in the same commit as the dependency change for traceability.
 
-6. **Push and open a PR**
-   - Reference any related issues in the PR description.
+6. **Push and open an MR**
+   - Reference any related issues in the MR description.
 
 ---
 
@@ -166,7 +166,7 @@ Always prefer the highest compatible version to minimize maintenance overhead.
 
 - Run `yarn dedupe` regularly to minimize duplicate versions.
 - Prefer the **highest compatible version** across all workspaces.
-- Review `yarn.lock` changes in pull requests to catch unexpected version drift.
+- Review `yarn.lock` changes in merge requests to catch unexpected version drift.
 - Align dependency ranges in `package.json` files to reduce the chance of drift.
 
 ### When to Run Deduplication

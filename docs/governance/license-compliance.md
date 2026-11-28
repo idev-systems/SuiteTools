@@ -74,8 +74,8 @@ See the [Third-Party Notices Guide](../guides/third-party-notices.md) for scope,
 
 If you discover a dependency that is **GPLv3‑incompatible**, raise it immediately via:
 
-- Open a GitHub issue
-- Submit a pull request
+- Open a [GitLab issue](https://gitlab.com/idev-systems/labs/SuiteTools/-/issues)
+- Submit a merge request
 - Email the project maintainers
 
 Your vigilance protects SuiteTools’ legal clarity and community trust.
@@ -105,5 +105,5 @@ It must evolve alongside licensing, attribution, and dependency practices.
 > 💡 **Principle:** License compliance is not just legal — it’s architectural.
 > Preserving SPDX headers, NOTICE blocks, and attribution formats ensures SuiteTools remains reproducible and trustworthy.
 
-> 🔗 **Practice:** Update this file in the same pull request as any license, attribution, or dependency change.
+> 🔗 **Practice:** Update this file in the same merge request as any license, attribution, or dependency change.
 > Cross‑link to updated standards (e.g. [ATTRIBUTION.md](../../ATTRIBUTION.md), [NOTICE](../../NOTICE)) so this document remains a reliable source of truth.

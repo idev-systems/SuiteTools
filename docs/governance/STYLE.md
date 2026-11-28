@@ -161,7 +161,7 @@ See [Linting Standard](../governance/standards/linting-standards.md) for details
 - Follow [Conventional Commits](https://www.conventionalcommits.org/) for all commit messages.
 - Changelog entries must:
   - Be **human‑readable**
-  - Link to relevant issues or PRs
+  - Link to relevant issues or MRs
   - Use consistent tense and voice
 
 > **Reminder:** This guide is a **living document** — if you find friction, propose an improvement.
