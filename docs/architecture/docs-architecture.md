@@ -139,7 +139,7 @@ Docs are **living architecture**: always accurate, discoverable, and aligned wit
 
 - **Track updates visibly** — changelogs, commits, badge clusters
 - **Record significant changes in the next release changelog** — not in the same merge request; see the [Build & Release Checklist](../guides/build-release-checklist.md)
-- **Revise at the point of change** — update docs in the same PR as code/governance changes
+- **Revise at the point of change** — update docs in the same MR as code/governance changes
 - **Link related updates** — connect guides, patterns, and governance notes
 
 ### Revise Documentation When
@@ -158,4 +158,4 @@ This document is itself **living architecture**. Revise it whenever SuiteTools�
 Stewardship means knowing **when to revise** and **how to track changes** so docs remain trusted.
 
 > 💡 **Principle:** Documentation about documentation must also live.
-> 🔗 **Practice:** Update this guide in the same pull request as related architectural or governance changes, and cross‑link new or updated standards so it remains a reliable map of the documentation ecosystem. See the [Governance Standards Index](../governance/standards/README.md).
+> 🔗 **Practice:** Update this guide in the same merge request as related architectural or governance changes, and cross‑link new or updated standards so it remains a reliable map of the documentation ecosystem. See the [Governance Standards Index](../governance/standards/README.md).

@@ -92,7 +92,7 @@ The following patterns guide how decisions are documented, implemented, and comm
   - **Attribution Integrity & Transparent Licensing** — preserve credit and licensing clarity.
 
 - **Document, Reinforce, and Implement with Traceability**
-  - Record the reasoning and link to related artifacts (issues, PRs, governance notes).
+  - Record the reasoning and link to related artifacts (issues, MRs, governance notes).
   - Reflect the decision in documentation, tooling, and configurations to enforce it where possible.
   - Log in changelogs, governance notes, or architectural summaries when appropriate.
 

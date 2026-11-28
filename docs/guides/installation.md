@@ -76,9 +76,9 @@ nvm use
 
 Yarn 4 does **not** enforce `engines` by itself. Root `postinstall` runs `scripts/check-node.mjs` and **fails** if the major version is not 24.
 
-### Requirements From NetSuite-TypeScript-SDF Template
+### Requirements From the NetSuite TypeScript SDF Project Template
 
-SuiteTools’ backend layout is based on the [NetSuite-TypeScript-SDF](https://github.com/mattplant/NetSuite-TypeScript-SDF) approach (TypeScript authoring + SDF FileCabinet output).
+SuiteTools’ backend layout is based on the [NetSuite TypeScript SDF Project Template](https://github.com/idev-systems/netsuite-ts-sdf-template) approach (TypeScript authoring + SDF FileCabinet output).
 You should be comfortable deploying a simple SDF project before working with SuiteTools.
 
 ---

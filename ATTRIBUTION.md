@@ -20,7 +20,7 @@ SuiteTools materials are dual‑licensed:
 
 The canonical project home is
 [gitlab.com/idev-systems/labs/SuiteTools](https://gitlab.com/idev-systems/labs/SuiteTools/).
-A public GitHub repository may be kept as a read-oriented mirror for discoverability.
+The copy at [github.com/idev-systems/SuiteTools](https://github.com/idev-systems/SuiteTools) is a read-only mirror.
 
 This guide provides ready‑to‑use attribution formats (Markdown and plaintext) for both cases, ensuring reuse remains clear, discoverable, and reproducible.
 

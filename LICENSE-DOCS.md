@@ -96,7 +96,7 @@ If unsure whether a file is covered, check for a CC badge or consult [`ATTRIBUTI
 
 Changes to this licensing policy require:
 
-1. A pull request with rationale in the description
+1. A merge request with rationale in the description
 2. Review and approval by maintainers
 3. Updates to `LICENSE-DOCS.md` and `ATTRIBUTION.md` to reflect the change
 4. Recorded in the next release changelog (`CHANGELOG.md`), not required in the same merge request

@@ -51,8 +51,6 @@ backend/
 └── README.md
 ```
 
-Build compiles `TypeScripts/SuiteTools/` → `src/FileCabinet/SuiteScripts/SuiteTools/` (see [NetSuite-TypeScript-SDF](https://github.com/mattplant/NetSuite-TypeScript-SDF)).
-
 ### Unit Tests (Jest + SuiteCloud Stubs)
 
 - Edit and assert against **`TypeScripts/`** only — do not treat generated FileCabinet JS as the system under test.
