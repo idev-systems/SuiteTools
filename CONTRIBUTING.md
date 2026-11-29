@@ -3,7 +3,7 @@
 > Part of the SuiteTools governance set.
 > See `/docs/governance` for related policies and resources.
 
-Last updated: 2026-08-17
+Last updated: 2026-11-28
 
 <!-- License badges: keep in sync with LICENSE, LICENSE-DOCS.md and ATTRIBUTION.md -->
 [![Docs License: CC BY 4.0](https://img.shields.io/badge/Docs%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE-DOCS.md) [![Source Code License: GPLv3-or-later](https://img.shields.io/badge/Source%20Code-GPLv3--or--later-yellow.svg)](LICENSE)
@@ -58,11 +58,20 @@ Quick reference for maintainers:
 ## 🔄 Contribution Workflow (for Maintainers & Future Reference)
 
 1. **Open** an issue first for significant changes — this ensures alignment with suite‑wide patterns.
-2. **Fork** and branch.
+2. **Branch** from the issue's **Create branch** button, which names the branch `<issue>-<slug>` (`116-github-mirror-organization`). Once contributions reopen, contributors branch in a fork.
 3. **Follow** coding standards:
    - TypeScript: strict mode, no implicit `any`
    - Linting must pass
-   - Follow the [Commit Message Format](./commit-draft-TEMPLATE.md) for clarity and traceability
+   - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/), with the issue number as the scope:
+
+     ```text
+     <type>(#<issue>): <summary>
+
+     <optional body>
+     ```
+
+     Types: `feat`, `fix`, `docs`, `refactor`, `perf`, `style`, `chore`. For example: `chore(#116): point docs at the GitHub mirror's new home`.
+   - The merge request title takes the same form: merge requests are squashed on merge, and the squashed commit takes the title
 4. **Document** your change:
    - Update relevant documents
    - Do not edit `CHANGELOG.md` unless this merge request *is* the release. Substantive work is recorded in the next release changelog — see the [Build & Release Checklist](./docs/guides/build-release-checklist.md)
