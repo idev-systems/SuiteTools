@@ -3,7 +3,7 @@
 > Part of the SuiteTools governance set.
 > See [/docs/governance](./README.md) for related policies and resources.
 
-Last updated: 2026-08-05
+Last updated: 2026-11-28
 
 <!-- License badges: keep in sync with LICENSE, LICENSE-DOCS.md and ATTRIBUTION.md -->
 [![Docs License: CC BY 4.0](https://img.shields.io/badge/Docs%20License-CC%20BY%204.0-lightgrey.svg)](../../LICENSE-DOCS.md) [![Source Code License: GPLv3-or-later](https://img.shields.io/badge/Source%20Code-GPLv3--or--later-yellow.svg)](../../LICENSE)
@@ -158,7 +158,7 @@ See [Linting Standard](../governance/standards/linting-standards.md) for details
 
 ## Commit & Changelog Style {#commit-changelog-style}
 
-- Follow [Conventional Commits](https://www.conventionalcommits.org/) for all commit messages.
+- Commit messages and merge request titles follow the format in [`CONTRIBUTING.md`](../../CONTRIBUTING.md#-contribution-workflow-for-maintainers--future-reference): [Conventional Commits](https://www.conventionalcommits.org/), with the issue number as the scope.
 - Changelog entries must:
   - Be **human‑readable**
   - Link to relevant issues or MRs
